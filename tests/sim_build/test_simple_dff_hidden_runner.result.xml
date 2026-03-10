@@ -1,6 +1,0 @@
-<testsuites name="results">
-  <testsuite name="all" package="all">
-    <property name="random_seed" value="1773112723" />
-    <testcase name="dff_simple_test" classname="test_simple_dff_hidden" file="/mnt/c/Users/shiva/OneDrive/Documents/initial/git/dff/tests/test_simple_dff_hidden.py" lineno="24" time="0.0019636154174804688" sim_time_ns="115000" ratio_time="58565439.53375425" />
-  </testsuite>
-</testsuites>
