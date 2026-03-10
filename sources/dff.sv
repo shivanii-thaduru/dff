@@ -5,7 +5,8 @@ module dff (
     output logic q
 );
 
-//internal logic
-
+always_ff @(posedge clk) begin
+    q <= d;
+end
 
 endmodule
